@@ -103,17 +103,6 @@ file for language models at [/llms.txt](https://philipptheserver.com/llms.txt).
 
 <div align="center">
 
-## Community
-
-</div>
-
-**Managing Director · Open Skunkforce e.V.**  
-I lead a small developer team and coordinate open-source initiatives. Once a year we host the embo++ and KiCon conferences in Germany - Bochum.
-
-🔗 [github.com/skunkforce](https://github.com/skunkforce)
-
-<div align="center">
-
 ## What's Next
 
 </div>
