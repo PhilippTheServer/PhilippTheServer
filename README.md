@@ -103,6 +103,18 @@ file for language models at [/llms.txt](https://philipptheserver.com/llms.txt).
 
 <div align="center">
 
+## Community
+
+</div>
+
+**Managing Director · Open Skunkforce e.V. (Jan 2025 – Dec 2026)**
+
+I led a small developer team and coordinated open-source initiatives. We hosted the embo++ and KiCon conferences in Bochum. The association was dissolved as of 1 December 2026.
+
+🔗 [github.com/skunkforce](https://github.com/skunkforce)
+
+<div align="center">
+
 ## What's Next
 
 </div>
